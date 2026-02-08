@@ -1,0 +1,16 @@
+,0
+Benign,0
+Bot,1
+BruteForce-Web,2
+BruteForce-XSS,3
+DDoS-HOIC,4
+DDoS-LOIC-HTTP,5
+DDoS-LOIC-UDP,6
+DoS-GoldenEye,7
+DoS-Hulk,8
+DoS-SlowHTTPTest,9
+DoS-Slowloris,10
+FTP-Bruteforce,11
+Infiltration,12
+SQL Injection,13
+SSH-Bruteforce,14
